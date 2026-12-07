@@ -1,0 +1,9 @@
+EMBED_MODEL = "intfloat/multilingual-e5-base"
+RERANK_MODEL = "BAAI/bge-reranker-v2-m3"
+CHROMA_DIR = "./chroma_db"
+COLLECTION = "journal_officiel"
+TOP_K_RETRIEVE = 15
+TOP_K_FINAL = 5
+MAX_CHUNK_CHARS = 1500
+OLLAMA_MODEL = "qwen3:1.7b"
+OLLAMA_HOST = "http://localhost:11434"

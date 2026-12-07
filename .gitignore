@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python virtual environments
+.venv/
+venv/
+env/
+NLP/
+
+# ChromaDB and generated embeddings
+chroma_db/
+.chroma/
+
+# Application runtime data
+data/documents/
+data/*.json
+
+# Streamlit and local configuration
+.streamlit/secrets.toml
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
